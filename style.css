@@ -328,3 +328,7 @@ header.wp-block-template-part:has(> .is-position-sticky):has(.wp-block-navigatio
 		}
 	}
 }
+/* Hide the date separator when there are no categories, such as for pages in search results. */
+.wp-block-group:has(> .wp-block-post-date):not(:has(> .wp-block-post-terms)) > p:has(> span[aria-hidden="true"]:only-child) {
+	display: none;
+}
